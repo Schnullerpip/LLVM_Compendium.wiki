@@ -10,4 +10,4 @@ The most trivial optimization is pattern matching on arithmetic identities, such
 
 see [doc](http://www.aosabook.org/en/llvm.html)
 
-> Each **LLVM pass is written as a C++ class** that derives (indirectly) from the **Pass** class. Most passes are written in a single .cpp file, and their subclass of the Pass class is defined in an anonymous namespace (which makes it completely private to the defining file). In order for the pass to be useful, code outside the file has to be able to get it, so a single function (to create the pass) is exported from the file
+> Each **LLVM pass is written as a C++ class** that derives (indirectly) from the **Pass** class. Most passes are written in a single .cpp file, and their subclass of the Pass class is defined in an anonymous namespace (which makes it completely private to the defining file). In order for the pass to be useful, code outside the file has to be able to get it, so a single function (to create the pass) is exported from the file. These passes are compiled into one or more .o files, which are then built into a series of archive libraries (.a files on Unix systems)
