@@ -18,3 +18,5 @@ There are 3 ways to interface with clang depending on your application, the foll
 > * want full control on how Clang is set up, including mapping of in-memory virtual files
 > * need to run over a specific subset of files in your project which is not necessarily related to any changes which would trigger rebuilds
 
+> If you need to analyze or modify code at the source level, Clang is better than LLVM. Doing analysis with LLVM means you must use LLVM’s internal representation of the code, which is similar to assembly.
+
