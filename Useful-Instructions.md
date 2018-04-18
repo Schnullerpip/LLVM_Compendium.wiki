@@ -1,3 +1,11 @@
+## clang-query
+useful REPL interface for the ASTMatchers API to be used like this:
+`$clang-query test.cpp --`
+`$clang-query> match fieldDecl()`
+`$clang-query> quit`
+so kann man diverse Matcher testen 
+
+
 ## llvm-ar
 The archiver produces an archive containing the given LLVM bitcode files, optionally with an index for faster lookup.
 
