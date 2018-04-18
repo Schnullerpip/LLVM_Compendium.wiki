@@ -1,8 +1,8 @@
 ## clang-query
 useful REPL interface for the ASTMatchers API to be used like this:
-`$clang-query test.cpp --`
-`$clang-query> match fieldDecl()`
-`$clang-query> quit`
+> ``$clang-query test.cpp --``
+> ``$clang-query> match fieldDecl()``
+> ``$clang-query> quit``
 so kann man diverse Matcher testen 
 
 
