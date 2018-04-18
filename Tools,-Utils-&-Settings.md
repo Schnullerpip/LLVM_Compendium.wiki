@@ -6,7 +6,7 @@ LLVM comes with various tools & utilities out-of-the-box, here are some which pr
 ### Tools
 * **clang-query**: 
 
-###Utils
+### Utils
 There are some scripts, plugins/extensions etc. for Visual Studio, VS Code, Vim, Texmate, Valgrind etc.
 located at [https://llvm.org/svn/llvm-project/llvm/trunk/utils/](https://llvm.org/svn/llvm-project/llvm/trunk/utils/)
 
@@ -16,7 +16,7 @@ located at [https://llvm.org/svn/llvm-project/llvm/trunk/utils/](https://llvm.or
 * TODO
 * TODO
 ### Settings
-* **Build Tasks:** [tasks.json](https://github.com/Schnullerpip/LLVM_Compendium/wiki/vscode/tasks.json)
+* **Build Tasks:** [tasks.json](https://github.com/Schnullerpip/LLVM_Compendium/wiki/tasks.json)
 
 ## Sublime Text 3
 ### Plugins
