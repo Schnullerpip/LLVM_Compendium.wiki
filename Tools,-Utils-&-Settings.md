@@ -16,7 +16,7 @@ located at [https://llvm.org/svn/llvm-project/llvm/trunk/utils/](https://llvm.or
 * TODO
 * TODO
 ### Settings
-* **Build Tasks:** [tasks.json](https://github.com/Schnullerpip/LLVM_Compendium/wiki/tasks.json)
+* **Build Tasks:** [tasks.json](https://github.com/Schnullerpip/LLVM_Compendium/tasks.json)
 
 ## Sublime Text 3
 ### Plugins
